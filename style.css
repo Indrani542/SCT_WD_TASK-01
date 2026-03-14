@@ -1,0 +1,57 @@
+body{
+margin:0;
+font-family:Arial;
+}
+
+#navbar{
+position:fixed;
+top:0;
+width:100%;
+background:#333;
+padding:15px;
+transition:0.4s;
+}
+
+#navbar ul{
+list-style:none;
+display:flex;
+justify-content:center;
+margin:0;
+padding:0;
+}
+
+#navbar ul li{
+margin:0 20px;
+}
+
+#navbar ul li a{
+color:white;
+text-decoration:none;
+font-size:18px;
+}
+
+#navbar ul li a:hover{
+color:yellow;
+}
+
+.hero{
+height:100vh;
+background:lightblue;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+.content{
+height:100vh;
+background:lightgray;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+.scrolled{
+background:black !important;
+}
